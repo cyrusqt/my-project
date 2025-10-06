@@ -1,10 +1,20 @@
-function App () {
-  return (
+import Greet from './component/Greet';
+import Welcome from './component/Welcome';
+import Navbar from './component/Navbar';
 
-    <div>
-          <h1>Hello React!</h1>
-          <p>This is my first React Project</p>
-    </div>
-  )
-}
+function App () {
+return (
+        <div className="App">
+            
+        {/*<Greet />
+        <Welcome /> */}
+        <Navbar />
+
+        </div>
+
+    );
+
+    }
+
+
 export default App;
